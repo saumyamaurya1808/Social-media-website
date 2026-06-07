@@ -1,0 +1,31 @@
+{
+  "name": "social-media-app",
+  "version": "1.0.0",
+  "description": "A full-stack social media application",
+  "main": "server/src/index.js",
+  "type": "module",
+  "scripts": {
+    "install-all": "npm install && cd client && npm install && cd ../server && npm install",
+    "dev": "concurrently \"cd client && npm run dev\" \"cd server && npm run dev\"",
+    "client": "cd client && npm run dev",
+    "client:build": "cd client && npm run build",
+    "server": "cd server && npm run dev",
+    "server:start": "cd server && npm start",
+    "build": "npm run client:build",
+    "start": "cd server && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "social-media",
+    "react",
+    "express",
+    "mongodb"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
+}
